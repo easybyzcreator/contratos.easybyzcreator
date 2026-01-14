@@ -1,0 +1,30 @@
+
+{
+  "name": "Easy Byz Creator - Gestão de Contratos",
+  "short_name": "Easy Byz",
+  "description": "Sistema profissional de gestão de contratos e assinaturas eletrônicas.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0A1E29",
+  "theme_color": "#0A1E29",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/qLWw4DLL/patitour-85.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://i.ibb.co/qLWw4DLL/patitour-85.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://i.ibb.co/qLWw4DLL/patitour-85.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

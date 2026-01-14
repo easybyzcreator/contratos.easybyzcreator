@@ -1,0 +1,7 @@
+{
+  "name": "Easy Byz Creator - Contract Manager",
+  "description": "A professional contract management and e-signature platform for Easy Byz Creator, featuring administrative dashboards and public signing portals.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
